@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beautifully designed changelog component showcasing recent updates, features, and improvements.">
+  <title>Changelog — Recent Updates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="changelog" id="changelog">
+    <header class="changelog__header">
+      <span class="changelog__badge">What's New</span>
+      <h1 class="changelog__title">Changelog</h1>
+      <p class="changelog__subtitle">All the latest updates, improvements, and fixes to our platform.</p>
+    </header>
+
+    <section class="timeline" id="timeline" aria-label="Changelog timeline">
+
+      <!-- Entry 1 -->
+      <article class="timeline__entry" id="entry-v2-4">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-04-10">April 10, 2026</time>
+            <span class="timeline__tag timeline__tag--feature">Feature</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.4 — AI-Powered Dashboard</h2>
+          <p class="timeline__description">
+            Introducing an entirely redesigned dashboard powered by intelligent insights. Get personalized recommendations, predictive analytics, and a streamlined workflow — all in one place.
+          </p>
+          <ul class="timeline__list">
+            <li>Real-time analytics with customizable widgets</li>
+            <li>Smart notifications that learn your preferences</li>
+            <li>Drag-and-drop layout builder for custom views</li>
+            <li>Dark mode support across all dashboard panels</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Entry 2 -->
+      <article class="timeline__entry" id="entry-v2-3-1">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-03-28">March 28, 2026</time>
+            <span class="timeline__tag timeline__tag--improvement">Improvement</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.3.1 — Performance Boost</h2>
+          <p class="timeline__description">
+            We've turbocharged the entire platform. Pages now load up to 3× faster, and API response times have been cut in half. You'll notice snappier navigation across every section.
+          </p>
+          <ul class="timeline__list">
+            <li>Optimized database queries for faster data retrieval</li>
+            <li>Lazy-loaded images and assets for quicker page renders</li>
+            <li>Reduced JavaScript bundle size by 40%</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Entry 3 -->
+      <article class="timeline__entry" id="entry-v2-3">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-03-15">March 15, 2026</time>
+            <span class="timeline__tag timeline__tag--feature">Feature</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.3 — Team Collaboration Suite</h2>
+          <p class="timeline__description">
+            Work better together with our new collaboration tools. Share projects, leave inline comments, assign tasks, and track progress — all without leaving the app.
+          </p>
+          <ul class="timeline__list">
+            <li>Real-time collaborative editing with presence indicators</li>
+            <li>Threaded comments on any project element</li>
+            <li>Role-based access control for teams</li>
+            <li>Activity feed showing all team actions</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Entry 4 -->
+      <article class="timeline__entry" id="entry-v2-2-2">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-02-20">February 20, 2026</time>
+            <span class="timeline__tag timeline__tag--bugfix">Bug Fix</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.2.2 — Stability Patch</h2>
+          <p class="timeline__description">
+            This release addresses several community-reported issues and improves overall stability of the platform.
+          </p>
+          <ul class="timeline__list">
+            <li>Fixed session timeout causing unexpected logouts</li>
+            <li>Resolved file upload failures on large attachments</li>
+            <li>Corrected timezone display in activity logs</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Entry 5 -->
+      <article class="timeline__entry" id="entry-v2-2">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-02-05">February 5, 2026</time>
+            <span class="timeline__tag timeline__tag--feature">Feature</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.2 — Integrations Marketplace</h2>
+          <p class="timeline__description">
+            Connect your favorite tools and services with our new integrations marketplace. Browse, install, and configure integrations in just a few clicks.
+          </p>
+          <ul class="timeline__list">
+            <li>50+ pre-built integrations at launch</li>
+            <li>Webhook support for custom workflows</li>
+            <li>OAuth 2.0 authentication for secure connections</li>
+            <li>Integration health monitoring dashboard</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Entry 6 -->
+      <article class="timeline__entry" id="entry-v2-1">
+        <div class="timeline__marker">
+          <span class="timeline__dot"></span>
+          <span class="timeline__line"></span>
+        </div>
+        <div class="timeline__content">
+          <div class="timeline__meta">
+            <time class="timeline__date" datetime="2026-01-12">January 12, 2026</time>
+            <span class="timeline__tag timeline__tag--improvement">Improvement</span>
+          </div>
+          <h2 class="timeline__heading">Version 2.1 — Accessibility Overhaul</h2>
+          <p class="timeline__description">
+            We're committed to making our platform usable by everyone. This update brings WCAG 2.1 AA compliance across all core features.
+          </p>
+          <ul class="timeline__list">
+            <li>Full keyboard navigation support</li>
+            <li>Screen reader optimizations and ARIA labels</li>
+            <li>High contrast mode with improved color ratios</li>
+            <li>Focus indicators on all interactive elements</li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+</body>
+</html>
